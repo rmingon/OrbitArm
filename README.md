@@ -30,9 +30,18 @@ With the carrier fixed, the reduction is ring / sun = 60 / 12 = **5:1**. The bas
 | Shoulder travel | ±50° |
 | Mounting plate | 117 x 90 mm |
 
+## CAD
+
+| File | |
+|---|---|
+| [cad/orbitarm.f3d](cad/orbitarm.f3d) | Fusion 360 archive, the source of truth |
+| [cad/orbitarm.step](cad/orbitarm.step) | STEP export for any other CAD tool |
+
+The STEP file only holds the bodies that are visible in the Fusion design. The gear caps, the motor cover and the elbow planets are hidden there, so open the F3D to get them.
+
 ## Status
 
-Work in progress. The CAD is done in Fusion 360.
+Work in progress.
 
 - [x] Base, shoulder and elbow gear sets
 - [x] Link, gear caps and motor cover
