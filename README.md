@@ -52,23 +52,12 @@ Work in progress.
 
 ## Renders
 
-The pictures are made with Blender from meshes exported out of Fusion. The Blender script rebuilds the kinematic chain, spins every gear at its real ratio and drives the exploded view, so the animation stays correct when the model changes.
+The pictures are made with Blender from meshes exported out of Fusion. The kinematic chain is rebuilt in Blender, every gear spins at its real ratio and the exploded view is driven from the same rig.
 
-```sh
-# 1. In Fusion: run render/export_fusion.py (Utilities > Scripts and Add-Ins)
-#    It writes render/meshes/*.obj and meta.json, and does not modify the design.
+## License
 
-# 2. Render the 450 frames (about 15 minutes on an Apple M5, EEVEE)
-blender -b -P render/scene.py -- --range 0 449 --out render/frames
+Copyright Ronan Mingon 2026.
 
-# 3. Encode
-./render/encode.sh
-```
+This source describes Open Hardware and is licensed under the CERN-OHL-P v2. You may redistribute and modify this source and make products using it under the terms of the [CERN-OHL-P v2](LICENSE).
 
-Quick checks while tuning poses or lights:
-
-```sh
-blender -b -P render/scene.py -- --frames 0,300 --scale 50 --out /tmp/arm
-```
-
-Poses, timing, camera moves and explode distances are plain tables near the bottom of `render/scene.py`.
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-P v2 for applicable conditions.
